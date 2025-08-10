@@ -1,4 +1,4 @@
-import libConfig from './lib.config';
+import libConfig from './lib.config.js';
 
 export default {
   ...libConfig,

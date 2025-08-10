@@ -18,3 +18,5 @@
  */
 
 export { UMAP, UMAPParameters } from './umap';
+export { adaptChromaToUmapKNN, ChromaRow, ChromaNeighbor } from './adapter';
+export { buildFuzzyGraphFromChroma, FuzzyGraphEdge, FuzzyGraphOptions } from './buildFuzzyGraph';
